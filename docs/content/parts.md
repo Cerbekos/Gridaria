@@ -25,7 +25,7 @@
 | 3 | お好みのキーキャップ | 42 | ![keycap  =250x250](../images/keycap.jpg =250x250) | 1u×36, 2u×2 |
 | 4 | XIAO BLE nRF52840 | 1 | ![xaioble](../images/nrf52840.jpg) |  |
 | 5 | LiPoバッテリー | 1 | ![lipob](../images/lipo.jpg =250x250) | [参考](https://www.amazon.co.jp/dp/B0H6ZTFS7Z?ref_=pe_63408012_578253412_t_fed_asin_title) |
-| 6 | 3Dプリントケース(トップ) | 1 | ![topcase](../images/Gridaria023.png) | [Gridaria-3Dプリントケース(BOOTH)](https://cerbekoskeyboard.booth.pm/) |
+| 6 | 3Dプリントケース(トップ) | 1 | ![topcase](../images/Gridaria023.png) | [Gridaria-3Dプリントケース](https://github.com/Cerbekos/Gridaria/tree/main/Case) |
 | 7 | 3Dプリントケース（ボトム） | 1 | ![bottomcase](../images/Gridaria024.png) | \--- |
 | 8 | 3Dプリントケース（スイッチプレート左右各1） | 2 | ![swplate](../images/Gridaria027.png) | \--- |
 | 9 | 3Dプリントケース（ロックパーツ左右各1） | 2 | ![lockparts](../images/Gridaria033.png) | \--- |
