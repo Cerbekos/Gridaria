@@ -18,7 +18,7 @@
 ## 1.ファームウェアの書き込み
 本工程では、ファームウェアをダウンロードし、`MCU（XIAO BLE）`へ書き込みます。
 **1-1.ファームウェアのダウンロード**
- [Gridaria firwmware](https://github.com/Cerbekos/Gridaria/tree/main/firmware) へアクセスし、ファームウェアの名前をクリックして`uf2ファイル`ダウンロードします。
+ [Gridaria firwmware](https://github.com/Cerbekos/Gridaria/tree/main/Firmware) へアクセスし、ファイル名をクリックしたあと、`Download raw file`ボタンをクリックし`uf2ファイル`ダウンロードします。
 
 **1-2.ファームウェアの書き込み**
 `XIAO BLE`を`USB`で`PC`に接続し、表面の`リセットボタン`を素早く2回押下します。

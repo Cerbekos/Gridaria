@@ -4,10 +4,11 @@
 ![alt text](../images/Gridaria028.jpg)
 
 ## 2.準備・接続方法
-1. `Gridaria-keymap-editor.html`をWeb Serial対応ブラウザー（Chrome / Edge）で開く。
-2. GridariaをPCへUSB接続する。
-3. 画面上部の`キーボードに接続`ボタンをクリックし、表示された一覧から接続するUSBデバイスを選択する。
-4. キーボードがロック状態の場合は、キーボード上のStudioロック解除キー（初期キーマップではレイヤー7の`&studio_unlock`）を押す。自動的に8レイヤー・各38キーのキーマップとフェーダー設定が読み込まれる。
+1. [Gridaria Keymap Editor](https://github.com/Cerbekos/Gridaria/tree/main/KeymapEditor)へアクセスし、ファイル名をクリックしたあと、`Download raw file`ボタンをクリックし`uf2ファイル`ダウンロードします。
+2. `GKE.html`をWeb Serial対応ブラウザー（Chrome / Edge）で開く。
+3. GridariaをPCへUSB接続する。
+4. 画面上部の`キーボードに接続`ボタンをクリックし、表示された一覧から接続するUSBデバイスを選択する。
+5. キーボードがロック状態の場合は、キーボード上のStudioロック解除キー（初期キーマップではレイヤー7の`&studio_unlock`）を押す。自動的に8レイヤー・各38キーのキーマップとフェーダー設定が読み込まれる。
 
 ```
 ⚠️USB接続にはWeb Serial対応ブラウザー（Chrome / Edge）とインターネット接続が必要です。
